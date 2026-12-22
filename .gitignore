@@ -1,0 +1,46 @@
+# Gradle
+android/.gradle/
+android/build/
+
+android/.idea/
+android/*.iml
+android/*.ipr
+android/*.iws
+android/captures/
+android/.vscode/
+
+# Android
+android/local.properties
+android/*.apk
+android/*.aab
+android/*.ap_
+android/*.dex
+android/*.jks
+android/*.keystore
+android/keystore.properties
+android/.cxx/
+android/obj/
+android/*.log
+android/*.tmp
+android/*.bak
+android/*~
+android/.DS_Store
+android/Thumbs.db
+android/.flutter-plugins
+android/.flutter-plugins-dependencies
+android/pubspec.lock
+android/.kotlin/
+
+# Backend
+backend/target/
+backend/**/*.rs.bk
+backend/Cargo.lock
+
+# Allgemein
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+.idea/
+.vscode/
